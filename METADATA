@@ -7,20 +7,20 @@ description: "Extremely Fast Compression algorithm http://www.lz4.org"
 third_party {
   license_type: RESTRICTED
   security {
-    tag: "NVD-CPE2.3:cpe:/a:lz4_project:lz4:1.10.0"
     tag: "android:on_device_usage"
     tag: "android:privilege_level:privileged"
     tag: "android:untrusted_input"
+    tag: "NVD-CPE2.3:cpe:/a:lz4_project:lz4:1.11.1"
   }
   last_upgrade_date {
-    year: 2024
-    month: 10
-    day: 1
+    year: 2026
+    month: 11
+    day: 27
   }
   identifier {
     type: "Git"
     value: "https://github.com/lz4/lz4.git"
-    version: "ebb370ca83af193212df4dcbadcc5d87bc0de2f0"
-    closest_version: "v1.10.0"
+    version: "aa4647fad575d01a874aaaadcdbe8e6a40e072f5"
+    closest_version: "v1.11.1"
   }
 }
